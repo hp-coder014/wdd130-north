@@ -1,0 +1,28 @@
+
+nav {
+    background-color: #202C38;
+}
+
+body {
+    background-color: #202C38;
+}
+
+#passage2, #passage1 {
+    background-color: white;
+    padding: 7px;
+    margin-bottom: 5px;
+}
+
+#passage2 {
+    /*text-align: center;*/
+}
+
+#passage2 img {
+    float: left;
+    margin-right: 13px;
+    margin-bottom: 7px;
+}
+
+#passage2 h2 {
+    margin-top: 2px;
+}
