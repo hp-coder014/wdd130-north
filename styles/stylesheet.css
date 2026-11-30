@@ -29,7 +29,7 @@ body {
     margin-bottom: 5px;
 }
 
-#passage2 {
+#passage2, #passage1 {
     background-color: #202C38;
     display: grid;
     grid-template-columns: 1fr 2fr;
@@ -41,11 +41,14 @@ body {
     margin: auto;
     margin-right: auto;
     margin-left: 10%;
+    width: 400px;
 }
 
 #passage2_text {
     grid-column: 2/3;
-    width: 80%;
+    width: 90%;
     background-color: white;
     margin: auto;
+    margin-top: 4%;
+    margin-bottom: 4%;
 }
