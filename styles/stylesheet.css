@@ -1,8 +1,13 @@
 
+body {
+    background-color: #202C38;
+    font-family: Verdana, sans-serif;
+}
+
 nav {
     background-color: #295A3A;
     color: white;
-    grid-template-columns: 1 1 1 1;
+    grid-template-columns: 100px 1 1 1;
     display: grid;
     align-items: center;
     height: 110px;
@@ -25,6 +30,10 @@ nav {
     display: flex;
     text-align: center;
     align-items: center;
+}
+
+#link1:hover, #link2:hover, #link3:hover {
+    background-color: #F9F397;
 }
 
 #link1 a, #link2 a, #link3 a {
@@ -51,10 +60,6 @@ nav {
     margin: auto;
 }
 
-body {
-    background-color: #202C38;
-}
-
 #passage2, #passage1 {
     background-color: #202C38;
     display: grid;
@@ -65,30 +70,43 @@ body {
     margin-bottom: 5px;
 }
 
-#passage2 img {
+#passage2 img, #passage1 img {
     grid-column: 1/2;
     margin: auto;
     margin-right: auto;
-    margin-left: 10%;
+    margin-left: auto;
     width: 400px;
 }
 
-#passage2_text {
+#passage2_text, #passage1_text {
     padding: 5px;
     grid-column: 2/3;
     width: 90%;
     background-color: white;
+    color: #295A3A;
     margin: auto;
     margin-top: 4%;
     margin-bottom: 4%;
 }
 
-#passage2_text h2 {
+h2 {
     margin-top: 0%;
+    font-family: Tahoma, 'Franklin Gothic Medium', Arial;
 }
 
-
-
 footer {
+    padding: 1%;
     background-color: #295A3A;
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    text-align: center;
+}
+
+footer img {
+    width: 250px;
+}
+
+footer p {
+    margin: auto;
+
 }
