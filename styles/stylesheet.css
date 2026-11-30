@@ -1,6 +1,22 @@
 
 nav {
-    background-color: #202C38;
+    background-color: #295A3A;
+    color: white;
+}
+
+nav a {
+    color: white;
+    background-color: aquamarine;
+    height: 200px;
+    width: 300px;
+}
+
+#logo {
+    background: url(../images/north_logo.jpeg);
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-size: cover;
 }
 
 body {
@@ -14,15 +30,22 @@ body {
 }
 
 #passage2 {
-    /*text-align: center;*/
+    background-color: #202C38;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
 }
 
 #passage2 img {
-    float: left;
-    margin-right: 13px;
-    margin-bottom: 7px;
+    grid-column: 1/2;
+    margin: auto;
+    margin-right: auto;
+    margin-left: 10%;
 }
 
-#passage2 h2 {
-    margin-top: 2px;
+#passage2_text {
+    grid-column: 2/3;
+    width: 80%;
+    background-color: white;
+    margin: auto;
 }
